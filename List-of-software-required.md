@@ -4,4 +4,4 @@
 * [mapbox](https://www.mapbox.com/developers/)
 
 ## Software development kit 
-[phonegap](http://docs.phonegap.com/)
+* [phonegap](http://docs.phonegap.com/)
