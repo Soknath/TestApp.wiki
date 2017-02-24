@@ -62,6 +62,7 @@ The above sample code will tell the browser to display a map using map box stree
 Final product should look like this link [leaflet mobile](http://leafletjs.com/examples/mobile/example.html) 
 
 ### Step 5
-Please try to improve your html by make it responsive with different device sizes. 
+Optional:
+Please try to improve your html by make it responsive with different device sizes. To achieve this a local server is required such as [XAMPP](https://www.apachefriends.org/index.html). However I don't want to mixed up all the things here. This will include in the next few exercises.   
  
 Please find other useful tutorial at leaflet.js homepage to get better start.
