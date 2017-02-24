@@ -21,7 +21,7 @@ Create a simple html file
 
 
 ### Step 2
-Import necessary CSS file normally inside head tag and Javascript file with can be in head tag or body tag
+Import necessary CSS files and Javascript files normally inside head tag
 ```
 ...
 <head>
@@ -31,7 +31,7 @@ Import necessary CSS file normally inside head tag and Javascript file with can 
 ...
 ```
 ### Step 3
-Write necessary container with html tag
+Write map container with div tag: this will later be referred to place more controls.
 ```
 ...
 <body>
