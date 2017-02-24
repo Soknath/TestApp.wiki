@@ -5,12 +5,12 @@ Create a simple html file
 <!DOCTYPE html>
 <html>
 <head>
-<title>Page Title</title>
+   <title>Page Title</title>
 </head>
 <body>
 
-<h1>My First Heading</h1>
-<p>My first paragraph.</p>
+   <h1>My First Heading</h1>
+   <p>My first paragraph.</p>
 
 </body>
 </html>
@@ -23,8 +23,8 @@ Import necessary CSS file normally inside head tag and Javascript file with can 
 ```
 ...
 <head>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.3/dist/leaflet.css" />
-<script src="https://unpkg.com/leaflet@1.0.3/dist/leaflet.js"></script>
+   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.3/dist/leaflet.css" />
+   <script src="https://unpkg.com/leaflet@1.0.3/dist/leaflet.js"></script>
 </head>
 ...
 ```
