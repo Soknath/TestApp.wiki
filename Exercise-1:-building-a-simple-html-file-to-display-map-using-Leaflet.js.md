@@ -43,8 +43,25 @@ Write map container with div tag: this will later be referred to place more cont
 Adding necessary javascript to visualize the map
 
 Finally It is ready to be visualized on browser and display your current location on map
-
+```javascript
+...
+<body>
+<script>
+   var map = L.map('map').fitWorld();
+   L.tileLayer('https://api.tiles.mapbox.com/v4/{id}/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoibWFwYm94IiwiYSI6ImNpejY4NXVycTA2emYycXBndHRqcmZ3N3gifQ.rJcFIG214AriISLbB6B5aw', {
+		maxZoom: 18,
+		attribution: 'Map data &copy; <a href="http://openstreetmap.org">OpenStreetMap</a> contributors, ' +
+			'<a href="http://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>, ' +
+			'Imagery © <a href="http://mapbox.com">Mapbox</a>',
+		id: 'mapbox.streets'
+	}).addTo(map);
+</script>
+</body>
+```
+The above sample code will tell the browser to display a map using map box street based map. 
 Final product should look like this link [leaflet mobile](http://leafletjs.com/examples/mobile/example.html) 
 
 ### Step 5
+Please try to improve your html by make it responsive with different device sizes. 
+ 
 Please find other useful tutorial at leaflet.js homepage to get better start.
