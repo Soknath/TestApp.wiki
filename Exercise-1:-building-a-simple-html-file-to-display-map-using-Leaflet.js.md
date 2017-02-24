@@ -26,8 +26,16 @@ Import necessary CSS file normally inside head tag and Javascript file with can 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.3/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.0.3/dist/leaflet.js"></script>
 </head>
+...
 ```
 ### Step 3
 Write necessary container with html tag
+```
+...
+<body>
+  <div id = "map"><div>
+</body>
+...
+```
 ### Step 4
 Visualize map on browser and display your current location on map
