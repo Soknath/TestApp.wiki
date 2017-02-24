@@ -1,5 +1,7 @@
 ### Step 1 
 Create a simple html file 
+
+
 ``<!DOCTYPE html>
 <html>
 <head>
@@ -10,6 +12,8 @@ Create a simple html file
 <p>My first paragraph.</p>
 </body>
 </html>``
+
+
 ### Step 2
 Import necessary CSS file and Javascript file
 ### Step 3
