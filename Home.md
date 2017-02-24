@@ -1,3 +1,6 @@
 Welcome to the TestApp wiki!
 
-In the next few weeks, we hope to be able to produce a simple app and perform more complicated app. At the meantime, I will try to periodically update this wiki to give your an idea along with exercise to get you start. 
+In the next few weeks, we hope to be able to produce a simple app and perform more complicated app. 
+In the meantime, I will try to periodically update this wiki to give your ideas along with exercise to get you start. 
+
+Cheer,
