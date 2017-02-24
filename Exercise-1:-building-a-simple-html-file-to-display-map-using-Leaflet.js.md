@@ -39,3 +39,8 @@ Write necessary container with html tag
 ```
 ### Step 4
 Visualize map on browser and display your current location on map
+
+Final product should look like this link [leaflet mobile](http://leafletjs.com/examples/mobile/example.html) 
+
+### Step 5
+Please find other useful tutorial at leaflet.js homepage to get better start.
