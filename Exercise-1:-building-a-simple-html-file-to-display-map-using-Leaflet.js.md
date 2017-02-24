@@ -9,7 +9,7 @@ Create a simple html file
 <h1>My First Heading</h1>
 <p>My first paragraph.</p>
 </body>
-</html>
+</html>``
 ### Step 2
 Import necessary CSS file and Javascript file
 ### Step 3
