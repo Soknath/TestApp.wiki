@@ -40,7 +40,9 @@ Write map container with div tag: this will later be referred to place more cont
 ...
 ```
 ### Step 4
-Visualize map on browser and display your current location on map
+Adding necessary javascript to visualize the map
+
+Finally It is ready to be visualized on browser and display your current location on map
 
 Final product should look like this link [leaflet mobile](http://leafletjs.com/examples/mobile/example.html) 
 
