@@ -1,17 +1,14 @@
 ### Step 1 
 Create a simple html file 
 
+```javascript
+function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+```
 
-`<!DOCTYPE html>`
-`<html>`
-`<head>`
-`<title>Page Title</title>`
-`</head>`
-`<body>`
-`<h1>My First Heading</h1>`
-`<p>My first paragraph.</p>`
-`</body>`
-`</html>`
 
 
 ### Step 2
