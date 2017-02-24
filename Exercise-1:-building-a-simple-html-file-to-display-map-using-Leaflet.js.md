@@ -1,3 +1,5 @@
+I assume you already have a basic understanding of html. However please take a look at [W3School](https://www.w3schools.com/html/default.asp) if you want to get a good understanding about html and others programming language.    
+
 ### Step 1 
 Create a simple html file 
 
