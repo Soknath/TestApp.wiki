@@ -45,3 +45,4 @@ window.addEventListener('DOMContentLoaded', readyState);
 ```javascript
 container.innerHTML = '<form><input type="text" name="search" placeholder="Search.."></form>'
 ```
+* remove others necessary style i.e. backgroundImage, width, ...
