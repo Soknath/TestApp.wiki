@@ -99,3 +99,4 @@ You just have added a search functionality with predefined lists, such as good s
 ```javascript
 <script src="./js/typeahead.js"></script>
 ```
+Finally, our map should look similar to [this](https://mapzen.com/documentation/search/images/geocoder-search-box.png)
