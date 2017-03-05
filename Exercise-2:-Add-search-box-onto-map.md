@@ -40,4 +40,7 @@ var readyState = function(e){
 
 window.addEventListener('DOMContentLoaded', readyState);
 ```
-* To change from button into search box. the following code has to be changed
+* To change from button into search box. the following code has to be added into container
+```javascript
+container.innerHTML = '<form><input type="text" name="search" placeholder="Search.."></form>'
+```
