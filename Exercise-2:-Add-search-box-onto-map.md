@@ -6,7 +6,7 @@ Tools required:
 Example on adding button onto map:
 * [Custom button on leaflet](http://www.coffeegnome.net/control-button-leaflet/)   
 
-1. The following codes tell leaflet to add a custom button on to map at the "topleft" position. The onAdd option allows lealfet the ability to style the button, while "onclick" function is ready to take action.
+# Step 1. The following codes tell leaflet to add a custom button on to map at the "topleft" position. The onAdd option allows lealfet the ability to style the button, while "onclick" function is ready to take action.
    
 ```javascript
 // http://www.coffeegnome.net/creating-contr…button-leaflet
