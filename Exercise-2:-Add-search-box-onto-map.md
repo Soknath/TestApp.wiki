@@ -8,6 +8,7 @@ Example on adding button onto map:
 
 The following code tell leaflet to add a custom button on to map at the "topleft" position. The onAdd onption gives the ability to style the button, while "onclick" function is ready to take action.   
 ```
+javascripts
 // http://www.coffeegnome.net/creating-contr…button-leaflet
 var customControl =  L.Control.extend({
 
