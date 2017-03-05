@@ -96,3 +96,6 @@ $('#the-basics .typeahead').typeahead({
 
 You just have added a search functionality with predefined lists, such as good start we will comeback here again when we get to know more about data and make this search through our database.
 * Please make sure that you have add the "typeahead.js" into header of html, otherwise you will get error when including this search functionality. 
+```javascript
+<script src="./js/typeahead.js"></script>
+```
