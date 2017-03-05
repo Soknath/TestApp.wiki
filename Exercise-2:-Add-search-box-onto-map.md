@@ -6,7 +6,8 @@ Tools required:
 Example on adding button onto map:
 * [Custom button on leaflet](http://www.coffeegnome.net/control-button-leaflet/)   
 
-# Step 1. The following codes tell leaflet to add a custom button on to map at the "topleft" position. The onAdd option allows lealfet the ability to style the button, while "onclick" function is ready to take action.
+# Step 1 
+The following codes tell leaflet to add a custom button on to map at the "topleft" position. The onAdd option allows lealfet the ability to style the button, while "onclick" function is ready to take action.
    
 ```javascript
 // http://www.coffeegnome.net/creating-contr…button-leaflet
@@ -41,8 +42,10 @@ var readyState = function(e){
 
 window.addEventListener('DOMContentLoaded', readyState);
 ```
-2. To change from button into search box. the following code has to be added into container
+# Step 2
+To change from button into search box. the following code has to be added into container
 ```javascript
 container.innerHTML = '<form><input type="text" name="search" placeholder="Search.."></form>'
 ```
-3. Remove others necessary style i.e. backgroundImage, width, ... and add autocomplet and suggestion into the box
+# Step 3
+Remove others necessary style i.e. backgroundImage, width, ... and add autocomplet and suggestion into the box
